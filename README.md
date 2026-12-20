@@ -6,7 +6,13 @@ Incluye backend modularizado y frontend en HTML, CSS y JavaScript.
 ### Deploy web
 
 [Ver demo en Render](https://recetify-urcf.onrender.com/)
-la primera carga puede tardar un momento en iniciar
+
+> La primera carga puede tardar un momento en iniciar.
+
+**Usuario de prueba**
+
+- Correo: `admin@gmail.com`
+- Contraseña: `1234`
 
 ### CARACTERISTICAS
 
@@ -30,7 +36,6 @@ Otros: Cors, Fetch API
 ## Estructura del proyecto
 
 ```
-git
 RECETIFY/
 ├── app/
 │   ├── __init__.py
