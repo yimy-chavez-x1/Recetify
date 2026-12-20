@@ -4,28 +4,35 @@ API REST desarrollada con Flask que permite gestionar recetas mediante operacion
 Incluye backend modularizado y frontend en HTML, CSS y JavaScript.
 
 ### Deploy web
+
 ```
-en render (https://recetify-urcf.onrender.com/)
+en render [Ver demo](https://recetify-urcf.onrender.com/).
+    la primera carga puede tardar un momento en iniciar
 ```
 
 ### CARACTERISTICAS
+
 ```
 - CRUD completo de recetas
 - Autenticación con JWT
 - Base de datos SQLite
-- Arquitectura modular 
-- Historial de cambios 
+- Arquitectura modular
+- Historial de cambios
 - Frontend HTML, JS, CSS
 ```
+
 ### TECNOLOGIAS
+
 ```
 Backend: Python con flask,SQLite y JWT
 Frontend: HTML, CSS y JS
 Otros: Cors, Fetch API
 ```
+
 ## Estructura del proyecto
+
 ```
-git 
+git
 RECETIFY/
 ├── app/
 │   ├── __init__.py
@@ -74,19 +81,25 @@ RECETIFY/
 ### Capturas de pantalla
 
 ### Registro de usuario
+
 ![Registro](assets/png_register.png)
 
 ### Página principal
+
 ![Home](assets/png_home.png)
 
 ### Crear receta
+
 ![Crear receta](assets/png_crear.png)
 
 ### Editar receta
+
 ![Editar receta](assets/png_editar.png)
 
 ### Eliminar receta
+
 ![Eliminar receta](assets/png_eliminar.png)
 
 ### Ver recetas
+
 ![Ver recetas](assets/png_ver.png)
