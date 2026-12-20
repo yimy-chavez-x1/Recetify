@@ -6,7 +6,7 @@ Incluye backend modularizado y frontend en HTML, CSS y JavaScript.
 ### Deploy web
 
 en render
-![Ver demo](https://recetify-urcf.onrender.com/).
+[Ver demo en Render](https://recetify-urcf.onrender.com/)
 la primera carga puede tardar un momento en iniciar
 
 ### CARACTERISTICAS
