@@ -1,4 +1,3 @@
-/* ===== Recetify · estilos compartidos ===== */
 :root {
   --bg: #fff7ee;
   --card: #ffffff;
@@ -6,9 +5,9 @@
   --muted: #8a7a70;
   --border: #ead9c8;
 
-  --primary: #e0622d;        /* naranja terracota */
+  --primary: #e0622d;        
   --primary-dark: #c24f1e;
-  --herb: #4f7d4a;           /* verde hierba */
+  --herb: #4f7d4a;           
   --herb-dark: #3d6339;
   --amber: #f1b94b;
   --amber-dark: #e3a52f;
@@ -57,7 +56,7 @@ h1 {
   line-height: 1.2;
 }
 
-/* ===== Formularios como tarjeta ===== */
+/*Formularios como tarjeta*/
 form {
   width: 100%;
   max-width: 440px;
@@ -91,7 +90,7 @@ input:focus, textarea:focus {
 
 textarea { min-height: 110px; resize: vertical; }
 
-/* ===== Botones ===== */
+
 button {
   width: 100%;
   padding: 13px 18px;
@@ -118,7 +117,7 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
-/* "Volver al Home": botón secundario */
+
 #btnHome {
   color: var(--herb);
   background: transparent;

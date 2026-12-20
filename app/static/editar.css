@@ -2,7 +2,6 @@
 
 textarea { min-height: 110px; }
 
-/* Actualizar: ámbar (igual que en el Home) */
 form button[type="submit"] { background: var(--amber); color: var(--text); }
 form button[type="submit"]:hover {
   background: var(--amber-dark);
