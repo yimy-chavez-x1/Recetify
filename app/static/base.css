@@ -1,0 +1,138 @@
+/* ===== Recetify · estilos compartidos ===== */
+:root {
+  --bg: #fff7ee;
+  --card: #ffffff;
+  --text: #3b2f2a;
+  --muted: #8a7a70;
+  --border: #ead9c8;
+
+  --primary: #e0622d;        /* naranja terracota */
+  --primary-dark: #c24f1e;
+  --herb: #4f7d4a;           /* verde hierba */
+  --herb-dark: #3d6339;
+  --amber: #f1b94b;
+  --amber-dark: #e3a52f;
+  --danger: #c93c32;
+  --danger-dark: #a82d25;
+
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(120, 70, 30, 0.12);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 0%, #ffe3cc 0, transparent 40%),
+    radial-gradient(circle at 100% 100%, #e3f0dd 0, transparent 40%),
+    var(--bg);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* marca arriba de cada página */
+body::before {
+  content: "🍳 Recetify";
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+h1 {
+  margin: 0 0 22px;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+/* ===== Formularios como tarjeta ===== */
+form {
+  width: 100%;
+  max-width: 440px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  color: var(--text);
+  background: #fffdfa;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input::placeholder, textarea::placeholder { color: #b7a79b; }
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(224, 98, 45, 0.15);
+}
+
+textarea { min-height: 110px; resize: vertical; }
+
+/* ===== Botones ===== */
+button {
+  width: 100%;
+  padding: 13px 18px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--primary);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+}
+
+button:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(224, 98, 45, 0.28);
+}
+
+button:active { transform: translateY(0); box-shadow: none; }
+
+button:focus-visible {
+  outline: 3px solid rgba(79, 125, 74, 0.45);
+  outline-offset: 2px;
+}
+
+/* "Volver al Home": botón secundario */
+#btnHome {
+  color: var(--herb);
+  background: transparent;
+  border-color: var(--herb);
+}
+
+#btnHome:hover {
+  color: #fff;
+  background: var(--herb);
+  box-shadow: 0 6px 14px rgba(79, 125, 74, 0.28);
+}
+
+@media (max-width: 480px) {
+  body { padding: 28px 12px; }
+  form { padding: 22px 18px; }
+  h1 { font-size: 1.7rem; }
+}

@@ -1,53 +1,45 @@
-body{
-  font-family: Arial, sans-serif;
-  background: #fafafa;
-  margin: 0;
-  padding: 40px;
+@import url("base.css");
 
-  display: flex;
-  justify-content: center; 
-  align-items: center;      
-  min-height: 100vh;        
+/* Registro + login lado a lado (se apilan en pantallas chicas) */
+body {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 24px;
 }
 
-.seccion{
+body::before {
+  flex-basis: 100%;
   text-align: center;
+  margin-bottom: 0;
+}
+
+.seccion {
   display: flex;
-  margin: 20px;
-
+  width: 100%;
+  max-width: 380px;
+  margin: 0;
 }
 
-.box{
-  background-color: blanchedalmond;
-  padding: 10px;
-  border-radius: 5px;
-  width: 300px;
+.box { max-width: none; text-align: left; }
 
-}
+.box h1 { font-size: 1.6rem; margin-bottom: 8px; text-align: center; }
 
-.box label{
+.box label {
   display: block;
-  margin-bottom: 10px;
-
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
 }
 
-.box input{
-  padding: 5px;
-  margin-top: 5px;
-
-}
-button{
-  width: 200px;
-  padding: 12px;
-  font-size: 16px;
-  border: none;
-  border-radius: 6px;
-  background: #4CAF50;
-  color: white;
-  cursor: pointer;
-  margin: 5px;
+.box input {
+  display: block;
+  margin-top: 6px;
+  font-weight: 400;
 }
 
-button:hover {
-  background: #45a049;
-}
+.box label:has(button) { margin-top: 6px; }
+
+/* Ingresar: verde para distinguirlo de Registrarse */
+#loginBtn { background: var(--herb); }
+#loginBtn:hover { background: var(--herb-dark); box-shadow: 0 6px 14px rgba(79, 125, 74, 0.28); }

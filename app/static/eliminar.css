@@ -1,46 +1,8 @@
-body {
-  font-family: Arial, sans-serif;
-  padding: 20px;
-  background: #fafafa;
-}
+@import url("base.css");
 
-h1 {
-  text-align: center;
-  color: #333;
-}
-
-form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  max-width: 300px;
-  margin: 0 auto;
-}
-
-input, button {
-  padding: 8px;
-  font-size: 1rem;
-}
-
-button {
-  width: 200px;
-  padding: 12px;
-  font-size: 16px;
-  border: none;
-  border-radius: 6px;
-  background: #e53935; 
-  color: white;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #c62828;
-}
-
-#btnHome {
-  background: #4CAF50; 
-}
-
-#btnHome:hover {
-  background: #45a049;
+/* Eliminar: rojo para que se note que es una acción delicada */
+form button[type="submit"] { background: var(--danger); }
+form button[type="submit"]:hover {
+  background: var(--danger-dark);
+  box-shadow: 0 6px 14px rgba(201, 60, 50, 0.28);
 }

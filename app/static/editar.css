@@ -1,51 +1,10 @@
-body {
-  font-family: Arial, sans-serif;
-  padding: 20px;
-  background: #fafafa;
-}
+@import url("base.css");
 
-h1 {
-  text-align: center;
-  color: #333;
-}
+textarea { min-height: 110px; }
 
-form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  max-width: 400px;
-  margin: 0 auto;
-}
-
-input, textarea, button {
-  padding: 8px;
-  font-size: 1rem;
-}
-
-textarea {
-  resize: vertical;
-  min-height: 80px;
-}
-
-button {
-  width: 200px;
-  padding: 12px;
-  font-size: 16px;
-  border: none;
-  border-radius: 6px;
-  background: #2196F3;
-  color: white;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #1976D2;
-}
-
-#btnHome {
-  background: #4CAF50; 
-}
-
-#btnHome:hover {
-  background: #45a049;
+/* Actualizar: ámbar (igual que en el Home) */
+form button[type="submit"] { background: var(--amber); color: var(--text); }
+form button[type="submit"]:hover {
+  background: var(--amber-dark);
+  box-shadow: 0 6px 14px rgba(227, 165, 47, 0.35);
 }
